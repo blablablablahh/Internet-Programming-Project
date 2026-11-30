@@ -1,26 +1,89 @@
 <!DOCTYPE html>
 <html lang="tr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Velora — Üzerindeki en güçlü detay sensin. Giyim mağazası okul projesi.">
-  <meta name="theme-color" content="#694184">
-  <title>Kayıt Ol | Velora</title>
-  <link rel="icon" href="resimler/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="urunler.js" defer></script>
-  <script src="urunler-en.js" defer></script>
-  <script src="i18n.js" defer></script>
-  <script src="script.js" defer></script>
-</head>
-<body data-sayfa="kayit">
-  <a href="#ana-icerik" class="skip">İçeriğe geç</a>
-  <header id="ust-menu"></header>
-  <main id="ana-icerik">
-    <noscript><p class="notice">Ürünleri ve sepeti görüntülemek için JavaScript'i etkinleştir.</p></noscript>
-    <div class="breadcrumb"><a href="index.html">Ana sayfa</a><span>/</span><span>Kayıt ol</span></div><div class="form-layout"><aside class="form-aside"><span class="eyebrow">VELORA DÜNYASINA KATIL</span><h2>Tarzın bir<br>imza olsun.</h2><p>Üzerindeki en güçlü detay sensin.</p><p>Bu form okul projesi için hazırlanmıştır. Denemek için örnek bilgiler kullanabilirsin.</p><span class="aside-letter" aria-hidden="true">V</span></aside><section class="form-card"><span class="eyebrow">TANIŞTIĞIMIZA MEMNUN OLDUK</span><h1 class="page-title">Kayıt ol</h1><p class="page-intro">Bilgilerini doldur, kendi stiline ilk adımını at.</p><div class="notice" id="kayit-sepet-ozeti" hidden></div><p class="demo-note">* işaretli alanlar zorunludur. Bu form gerçek hesap oluşturmaz.</p><form id="kayit-formu" novalidate><div class="form-grid"><div class="field "><label for="ad">Ad *</label><input id="ad" name="ad" type="text" autocomplete="given-name" placeholder="Adın" required maxlength="60" aria-describedby="ad-hata"><span id="ad-hata" class="error" data-hata="ad"></span></div><div class="field "><label for="soyad">Soyad *</label><input id="soyad" name="soyad" type="text" autocomplete="family-name" placeholder="Soyadın" required maxlength="60" aria-describedby="soyad-hata"><span id="soyad-hata" class="error" data-hata="soyad"></span></div><div class="field "><label for="eposta">E-posta adresi *</label><input id="eposta" name="eposta" type="email" autocomplete="email" placeholder="ornek@eposta.com" required maxlength="150" aria-describedby="eposta-hata"><span id="eposta-hata" class="error" data-hata="eposta"></span></div><div class="field "><label for="telefon">Cep telefonu *</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required maxlength="60" aria-describedby="telefon-hata"><span id="telefon-hata" class="error" data-hata="telefon"></span></div><div class="field full"><label for="sehir">Şehir *</label><input id="sehir" name="sehir" type="text" autocomplete="address-level2" placeholder="Yaşadığın şehir" required maxlength="60" aria-describedby="sehir-hata"><span id="sehir-hata" class="error" data-hata="sehir"></span></div><div class="field full"><label for="adres">Adres *</label><textarea id="adres" name="adres" rows="3" placeholder="Mahalle, sokak, bina ve daire numarası" autocomplete="street-address" minlength="10" maxlength="500" required aria-describedby="adres-hata"></textarea><span id="adres-hata" class="error" data-hata="adres"></span></div></div><label class="consent"><input id="onay" name="onay" type="checkbox" required aria-describedby="onay-hata"><span>Bu formun bir okul projesi olduğunu ve gerçek hesap oluşturmadığını anladım. *</span></label><span id="onay-hata" class="error" data-hata="onay"></span><button class="button dark wide" type="submit" style="margin-top:15px">Kaydı tamamla</button></form><div class="success" id="kayit-basarili" role="status" hidden></div></section></div>
-  </main>
-  <footer id="alt-menu"></footer>
-  <div id="bildirim" class="toast" role="status" aria-live="polite" hidden></div>
-</body>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Velora — Üzerindeki en güçlü detay sensin. Giyim mağazası okul projesi.">
+    <meta name="theme-color" content="#694184">
+    <title>Kayıt Ol | Velora</title>
+    <link rel="icon" href="resimler/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="urunler.js" defer></script>
+    <script src="urunler-en.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body data-sayfa="kayit">
+    <a href="#ana-icerik" class="skip">İçeriğe geç</a>
+    <header id="ust-menu"></header>
+    <main id="ana-icerik">
+      <noscript>
+        <p class="notice">Ürünleri ve sepeti görüntülemek için JavaScript'i etkinleştir.</p>
+      </noscript>
+      <div class="breadcrumb">
+        <a href="index.html">Ana sayfa</a>
+        <span>/</span>
+        <span>Kayıt ol</span>
+      </div>
+      <div class="form-layout">
+        <aside class="form-aside">
+          <span class="eyebrow">VELORA DÜNYASINA KATIL</span>
+          <h2>Tarzın bir<br>imza olsun.</h2>
+          <p>Üzerindeki en güçlü detay sensin.</p>
+          <p>Bu form okul projesi için hazırlanmıştır. Denemek için örnek bilgiler kullanabilirsin.</p>
+          <span class="aside-letter" aria-hidden="true">V</span>
+        </aside>
+        <section class="form-card">
+          <span class="eyebrow">TANIŞTIĞIMIZA MEMNUN OLDUK</span>
+          <h1 class="page-title">Kayıt ol</h1>
+          <p class="page-intro">Bilgilerini doldur, kendi stiline ilk adımını at.</p>
+          <div class="notice" id="kayit-sepet-ozeti" hidden></div>
+          <p class="demo-note">* işaretli alanlar zorunludur. Bu form gerçek hesap oluşturmaz.</p>
+          <form id="kayit-formu" novalidate>
+            <div class="form-grid">
+              <div class="field ">
+                <label for="ad">Ad *</label>
+                <input id="ad" name="ad" type="text" autocomplete="given-name" placeholder="Adın" required maxlength="60" aria-describedby="ad-hata">
+                <span id="ad-hata" class="error" data-hata="ad"></span>
+              </div>
+              <div class="field ">
+                <label for="soyad">Soyad *</label>
+                <input id="soyad" name="soyad" type="text" autocomplete="family-name" placeholder="Soyadın" required maxlength="60" aria-describedby="soyad-hata">
+                <span id="soyad-hata" class="error" data-hata="soyad"></span>
+              </div>
+              <div class="field ">
+                <label for="eposta">E-posta adresi *</label>
+                <input id="eposta" name="eposta" type="email" autocomplete="email" placeholder="ornek@eposta.com" required maxlength="150" aria-describedby="eposta-hata">
+                <span id="eposta-hata" class="error" data-hata="eposta"></span>
+              </div>
+              <div class="field ">
+                <label for="telefon">Cep telefonu *</label>
+                <input id="telefon" name="telefon" type="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required maxlength="60" aria-describedby="telefon-hata">
+                <span id="telefon-hata" class="error" data-hata="telefon"></span>
+              </div>
+              <div class="field full">
+                <label for="sehir">Şehir *</label>
+                <input id="sehir" name="sehir" type="text" autocomplete="address-level2" placeholder="Yaşadığın şehir" required maxlength="60" aria-describedby="sehir-hata">
+                <span id="sehir-hata" class="error" data-hata="sehir"></span>
+              </div>
+              <div class="field full">
+                <label for="adres">Adres *</label>
+                <textarea id="adres" name="adres" rows="3" placeholder="Mahalle, sokak, bina ve daire numarası" autocomplete="street-address" minlength="10" maxlength="500" required aria-describedby="adres-hata"></textarea>
+                <span id="adres-hata" class="error" data-hata="adres"></span>
+              </div>
+            </div>
+            <label class="consent">
+              <input id="onay" name="onay" type="checkbox" required aria-describedby="onay-hata">
+              <span>Bu formun bir okul projesi olduğunu ve gerçek hesap oluşturmadığını anladım. *</span>
+            </label>
+            <span id="onay-hata" class="error" data-hata="onay"></span>
+            <button class="button dark wide" type="submit" style="margin-top:15px">Kaydı tamamla</button>
+          </form>
+          <div class="success" id="kayit-basarili" role="status" hidden></div>
+        </section>
+      </div>
+    </main>
+    <footer id="alt-menu"></footer>
+    <div id="bildirim" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
 </html>
