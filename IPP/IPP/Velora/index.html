@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Velora — Üzerindeki en güçlü detay sensin. Giyim mağazası okul projesi.">
+    <meta name="theme-color" content="#694184">
+    <title>Koleksiyon | Velora</title>
+    <link rel="icon" href="resimler/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="urunler.js" defer></script>
+    <script src="urunler-en.js" defer></script>
+    <script src="i18n.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body data-sayfa="liste">
+    <a href="#ana-icerik" class="skip">İçeriğe geç</a>
+    <header id="ust-menu"></header>
+    <main id="ana-icerik">
+      <noscript>
+        <p class="notice">Ürünleri ve sepeti görüntülemek için JavaScript'i etkinleştir.</p>
+      </noscript>
+      <div class="breadcrumb">
+        <span>Ana sayfa</span>
+        <span>/</span>
+        <span>Koleksiyon</span>
+      </div>
+      <section class="hero" aria-labelledby="hero-baslik">
+        <div class="hero-copy">
+          <span class="eyebrow">KENDİ HİKÂYENİ GİY</span>
+          <h1 id="hero-baslik">Üzerindeki en<br>güçlü detay<br><em>sensin.</em></h1>
+          <p>İddialı çizgiler, romantik dokunuşlar.<br>Tarzını yansıtan parçalarla tanış.</p>
+          <a class="button dark" href="#koleksiyon">Koleksiyonu keşfet</a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-letter">V</span>
+          <span class="hero-seal">KENDİN<br>GİBİ</span>
+          <span class="hero-caption">VELORA · KENDİ İZİNİ BIRAK</span>
+        </div>
+      </section>
+      <section id="koleksiyon" aria-labelledby="koleksiyon-baslik">
+        <div class="collection-heading">
+          <div>
+            <span class="eyebrow">SENİN SEÇKİN, SENİN İMZAN</span>
+            <h2 id="koleksiyon-baslik">Koleksiyonu keşfet</h2>
+          </div>
+          <p id="sonuc-sayisi" aria-live="polite"></p>
+        </div>
+        <div class="shop-layout">
+          <aside aria-label="Koleksiyon filtreleri">
+            <h3 class="filter-heading">KATEGORİLER</h3>
+            <div class="category-list" id="kategoriler"></div>
+            <div class="filter-box">
+              <label><input id="sadece-favoriler" type="checkbox"> Yalnızca favorilerim</label>
+            </div>
+            <div class="filter-note"><strong>En güçlü detay sensin.</strong>Bir çizgi, bir fiyonk, bir renk.<br>Gerisi senin hikâyen.</div>
+          </aside>
+          <div>
+            <div class="toolbar">
+              <label class="search-box">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="10" cy="10" r="6"/>
+                  <path d="m15 15 6 6"/>
+                </svg>
+                <span class="sr-only">Ürün adı veya renk ara</span>
+                <input id="arama" type="search" placeholder="Bir parça ara…">
+              </label>
+              <label>
+                <span class="sr-only">Ürünleri sırala</span>
+                <select id="sirala" class="select">
+                  <option value="onerilen">Önerilen sıralama</option>
+                  <option value="artan">Fiyat: Artan</option>
+                  <option value="azalan">Fiyat: Azalan</option>
+                  <option value="isim">Ürün adı: A–Z</option>
+                </select>
+              </label>
+            </div>
+            <div id="urun-listesi" class="grid"></div>
+            <p id="liste-sonu" class="results-note"></p>
+            <p class="demo-note">Tüm fiyatlar, bedenler ve stok seçenekleri okul projesi için örnektir.</p>
+          </div>
+        </div>
+      </section>
+      <section class="benefits" aria-label="Örnek mağaza hizmetleri">
+        <div class="benefit">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M1 5h13v12H1zM14 9h5l4 5v3h-9"/>
+            <circle cx="6" cy="18" r="3"/>
+            <circle cx="18" cy="18" r="3"/>
+          </svg>
+          <div>
+            <strong>Stilin kapında</strong>
+            <p>2.000 TL üzeri örnek ücretsiz kargo</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 7h10a7 7 0 0 1 0 14h-3M5 7l5-5M5 7l5 5"/>
+          </svg>
+          <div>
+            <strong>Kendine yer aç</strong>
+            <p>Birbirini tamamlayan parçalar</p>
+          </div>
+        </div>
+        <div class="benefit">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z"/>
+          </svg>
+          <div>
+            <strong>Detaylarda sen varsın</strong>
+            <p>Güçlü çizgiler, sana ait bir stil</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="alt-menu"></footer>
+    <div id="bildirim" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
